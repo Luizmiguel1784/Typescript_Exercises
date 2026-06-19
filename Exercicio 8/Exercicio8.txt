@@ -1,0 +1,7 @@
+1. Crie dois arquivos: `index.html` e `app.js`.
+2. Implemente:
+    - Um objeto `pessoa` com **nome, idade e profissão**.
+    - Um método `apresentar` que retorna uma frase com esses dados.
+    - Um objeto `carro` com **marca, modelo, ano e um método ligar()** que imprime “Carro ligado”.
+    - Um objeto `loja` com **nome e produtos (array)**. Use `for...in` ou `Object.entries` para listar todos os produtos.
+3. Teste no navegador e no terminal.
